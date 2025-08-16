@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi primer sitio web</title>
+  <style>
+    :root{
+      --morado:#5624d0;
+      --negro:#1c1d1f;
+      --blanco:#ffffff;
+      --gris:#f6f7fb;
+      --borde:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: Arial, Helvetica, sans-serif;
+      background: var(--gris); color: var(--negro); line-height:1.55;
+    }
+    .container{max-width: 900px; margin: 0 auto; padding: 0 16px;}
+    header{background: var(--morado); color: var(--blanco); padding: 18px 0; text-align: center;}
+    header h1{margin:0}
+    nav{background: var(--negro); text-align: center; padding:10px 0}
+    nav a{color:#fff; text-decoration:none; margin:0 10px; padding:6px 10px; border-radius:4px}
+    nav a:hover{background: rgba(255,255,255,.12)}
+    main{padding: 18px 0}
+    section{background: var(--blanco); border:1px solid var(--borde); border-radius:8px; padding:16px; margin-bottom:14px}
+    section h2{margin:0 0 8px}
+    img{max-width:100%; display:block; border-radius:8px; border:1px solid var(--borde); margin:8px auto}
+    .info{
+      margin-top: 10px;
+      display: grid; gap:8px;
+    }
+    .info > div{
+      background: rgba(86,36,208,.10);
+      padding: 8px; border-radius:6px;
+      display:grid; grid-template-columns: 150px 1fr; gap:10px;
+    }
+    .info dt{font-weight:bold; margin:0}
+    .info dd{margin:0}
+    @media (max-width:520px){
+      .info > div{grid-template-columns: 1fr}
+    }
+    main a{color: var(--morado)}
+    main a:hover{text-decoration: underline}
+    form{display:grid; gap:10px}
+    input,textarea,button{font:inherit}
+    input,textarea{padding:10px 12px; border:1px solid var(--borde); border-radius:6px}
+    button{align-self:start; background: var(--morado); color:#fff; border:none; padding:10px 14px; border-radius:999px; cursor:pointer}
+    thead th{background: var(--morado); color:#fff}
+    table{width:100%; border-collapse: collapse}
+    th,td{border:1px solid var(--borde); padding:8px; text-align:left}
+    tbody tr:nth-child(odd){background:#fafafa}
+    footer{background: var(--negro); color:#fff; text-align:center; padding:14px 0; margin-top: 8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Bienvenido a nuestra primera página web</h1>
+    </div>
+  </header>
+  <div class="container">
+    <main>
+      <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Hola, este es un ejemplo básico de un sitio web hecho en HTML y CSS. Aquí puedes ver algunos de los elementos básicos y etiquetas más comunes.</p>
+        <img src="https://www.aeccglobal.com.ph/images/2022/10/10/study-computer-science-abroad.webp" alt="prog" style="width:100%; max-width:800px; border-radius:8px; display:block; margin:auto;">
+        <dl class="info">
+          <div>
+            <dt>Materia:</dt>
+            <dd>Diseño de Front-End</dd>
+          </div>
+          <div>
+            <dt>Maestra:</dt>
+            <dd>Alexia Isabel Carrazco Sánchez</dd>
+          </div>
+          <div>
+            <dt>Alumnos:</dt>
+            <dd>Cinthya Guadalupe Flores Vidal y Ángel David Herrera Ceceña</dd>
+          </div>
+          <div>
+            <dt>Lugar y fecha:</dt>
+            <dd>Hermosillo, Sonora a 14 de agosto de 2025</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="about">
+        <h2>Acerca de</h2>
+        <p>Fuentes para aprender HTML y CSS:</p>
+        <ul>
+          <li><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">HTML</a></li>
+          <li><a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">CSS</a></li>
+          <li><a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/" target="_blank" rel="noopener">Free Code Camp: Responsive Web Design</a></li>
+        </ul>
+      </section>
+      <section id="contact">
+        <h2>Contacto</h2>
+        <form action="/submit_form" method="post">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" required>
+          <label for="message">Mensaje:</label>
+          <textarea id="message" name="message" rows="4" cols="50"></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+      <section>
+        <h2>Tabla de datos</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Apellido</th>
+              <th>Teléfono</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cinthya</td>
+              <td>Flores</td>
+              <td>6624567894</td>
+            </tr>
+            <tr>
+              <td>Ángel</td>
+              <td>Herrera</td>
+              <td>6621456789</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <footer>
+    &copy; 2025 Mi primer sitio web, elaborado por Cinthya Guadalupe Flores Vidal y Ángel David Herrera Ceceña. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
